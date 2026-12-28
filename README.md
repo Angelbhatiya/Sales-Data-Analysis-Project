@@ -1,7 +1,8 @@
 # Sales-Data-Analysis-Project
 A Python-based Sales Data Analysis project focused on data cleaning, validation, and Exploratory Data Analysis (EDA). Using Pandas, NumPy, Matplotlib, and Seaborn, it transforms raw sales data into analysis-ready datasets and explores sales performance across products, categories, cities, and months through visualizations.
 
-#Project Objectives
+# Project Objectives
+
 -> Understand and explore the raw sales dataset.
 -> Handle missing values and duplicate records.
 -> Standardize inconsistent text values.
@@ -11,7 +12,8 @@ A Python-based Sales Data Analysis project focused on data cleaning, validation,
 -> Analyze sales performance across products, categories, cities, and months.
 -> Visualize sales trends using graphs.
 
-#Project Workflow
+# Project Workflow
+
 1. Data Understanding
 2. Data Cleaning
 3. Data Validation
@@ -29,6 +31,7 @@ A Python-based Sales Data Analysis project focused on data cleaning, validation,
 6. Data Visualization
 
 # What I Learned
+
 Through this project, I learned:
 -> How to work with CSV datasets using Pandas.
 -> How to handle missing values and duplicate records.
