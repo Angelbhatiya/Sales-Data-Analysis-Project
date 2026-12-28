@@ -1,0 +1,252 @@
+Order_ID,Order_Date,Customer_ID,Product,Category,Quantity,Unit_Price_INR,Sales_INR,City,Sales_Channel,Payment_Method,Order_Status,Calculated_Sales,Sales_Mismatch,Invalid_Quantity,Invalid_Unit_Price,Invalid_Sales,Invalid_Date
+ORD-10001,2025-01-01,CUST-139,Laptop,Computers,4.0,61242.09,244968.36,Kolkata,Online,Cash,Completed,244968.36,False,False,False,False,False
+ORD-10002,2025-02-01,CUST-187,Laptop,Computers,3.0,65238.13,195714.39,Chennai,Marketplace,Debit Card,Completed,195714.38999999998,False,False,False,False,False
+ORD-10003,2025-03-01,CUST-117,Tablet,Mobiles,3.0,21431.51,64294.53,Jaipur,Marketplace,Cash,Completed,64294.53,False,False,False,False,False
+ORD-10004,2025-05-01,CUST-140,Tablet,Mobiles,3.0,20799.85,62399.55,Pune,Retail Store,Net Banking,Completed,62399.549999999996,False,False,False,False,False
+ORD-10005,2025-06-01,CUST-115,Tablet,Mobiles,5.0,22579.32,112896.6,Kolkata,Marketplace,Credit Card,Completed,112896.6,False,False,False,False,False
+ORD-10006,2025-08-01,CUST-180,Webcam,Accessories,3.0,3378.17,10134.51,Kolkata,Online,Credit Card,Completed,10134.51,False,False,False,False,False
+ORD-10007,2025-09-01,CUST-167,Monitor,Computers,1.0,13497.44,13497.44,Chennai,Marketplace,Cash,Completed,13497.44,False,False,False,False,False
+ORD-10008,2025-11-01,CUST-129,Webcam,Accessories,3.0,3117.09,9351.27,Pune,Retail Store,Cash,Completed,9351.27,False,False,False,False,False
+ORD-10009,2025-12-01,CUST-130,Monitor,Computers,1.0,14429.54,14429.54,Pune,Retail Store,Cash,Cancelled,14429.54,False,False,False,False,False
+ORD-10010,2025-01-14,CUST-175,Monitor,Computers,1.0,15080.77,15080.77,Pune,Online,Cash,Cancelled,15080.77,False,False,False,False,False
+ORD-10011,2025-01-15,CUST-180,Monitor,Computers,5.0,14173.69,70868.45,Delhi,Online,Cash,Returned,70868.45,False,False,False,False,False
+ORD-10012,2025-01-17,CUST-118,Smartphone,Mobiles,5.0,25241.23,126206.15,Kolkata,Marketplace,Cash,Returned,126206.15,False,False,False,False,False
+ORD-10013,2025-01-18,CUST-150,Monitor,Computers,4.0,15314.11,61256.44,Bengaluru,Retail Store,Debit Card,Completed,61256.44,False,False,False,False,False
+ORD-10014,2025-01-20,CUST-111,Smartphone,Mobiles,2.0,28943.06,57886.12,Chennai,Retail Store,Net Banking,Unknown,57886.12,False,False,False,False,False
+ORD-10015,2025-01-21,CUST-151,Laptop,Computers,4.0,63670.51,254682.04,Hyderabad,Online,Debit Card,Returned,254682.04,False,False,False,False,False
+ORD-10016,2025-01-22,CUST-103,Headphones,Accessories,4.0,2468.36,9873.44,Jaipur,Online,Credit Card,Completed,9873.44,False,False,False,False,False
+ORD-10017,2025-01-24,CUST-174,Webcam,Accessories,5.0,3029.72,15148.6,Pune,Online,Credit Card,Cancelled,15148.599999999999,False,False,False,False,False
+ORD-10018,2025-01-25,CUST-159,Headphones,Accessories,3.0,2528.52,7585.56,Hyderabad,Marketplace,Net Banking,Returned,7585.5599999999995,False,False,False,False,False
+ORD-10019,2025-01-27,CUST-129,Monitor,Computers,3.0,15410.66,46231.98,Mumbai,Retail Store,Upi,Completed,46231.979999999996,False,False,False,False,False
+ORD-10020,2025-01-28,CUST-165,Laptop,Computers,4.0,61527.28,246109.12,Chennai,Online,Net Banking,Completed,246109.12,False,False,False,False,False
+ORD-10021,2025-01-30,CUST-145,Webcam,Accessories,1.0,3325.65,3325.65,Bengaluru,Online,Credit Card,Completed,3325.65,False,False,False,False,False
+ORD-10022,2025-01-31,CUST-157,Headphones,Accessories,4.0,2430.91,9723.64,Jaipur,Online,Credit Card,Completed,9723.64,False,False,False,False,False
+ORD-10023,2025-02-02,CUST-145,Headphones,Accessories,5.0,2704.29,13521.45,Chennai,Retail Store,Credit Card,Completed,13521.45,False,False,False,False,False
+ORD-10024,2025-03-02,CUST-170,Unknown,Accessories,2.0,3338.81,6677.62,Kolkata,Retail Store,Unknown,Completed,6677.62,False,False,False,False,False
+ORD-10025,2025-05-02,CUST-112,Laptop,Computers,1.0,66992.27,66992.27,Pune,Marketplace,Credit Card,Returned,66992.27,False,False,False,False,False
+ORD-10026,2025-06-02,CUST-152,Headphones,Accessories,5.0,2338.39,11691.95,Bengaluru,Marketplace,Upi,Returned,11691.949999999999,False,False,False,False,False
+ORD-10027,2025-08-02,CUST-128,Monitor,Computers,4.0,14303.07,57212.28,Chennai,Online,Debit Card,Completed,57212.28,False,False,False,False,False
+ORD-10028,2025-09-02,CUST-108,Mouse,Accessories,4.0,884.85,3539.4,Kolkata,Online,Upi,Completed,3539.4,False,False,False,False,False
+ORD-10029,2025-10-02,CUST-161,Smartphone,Mobiles,2.0,26009.34,52018.68,Pune,Online,Debit Card,Returned,52018.68,False,False,False,False,False
+ORD-10030,2025-12-02,CUST-183,Unknown,Mobiles,2.0,28453.94,56907.88,Bengaluru,Retail Store,Cash,Completed,56907.88,False,False,False,False,False
+ORD-10031,2025-02-13,CUST-138,Headphones,Accessories,1.0,2729.28,2729.28,Bengaluru,Retail Store,Cash,Completed,2729.28,False,False,False,False,False
+ORD-10032,2025-02-15,CUST-144,Laptop,Computers,2.0,61884.77,123769.54,Bengaluru,Marketplace,Upi,Completed,123769.54,False,False,False,False,False
+ORD-10033,2025-02-16,CUST-185,Keyboard,Accessories,3.0,1716.11,5148.33,Delhi,Retail Store,Debit Card,Cancelled,5148.33,False,False,False,False,False
+ORD-10034,2025-02-18,CUST-102,Monitor,Computers,2.0,15446.25,30892.5,Pune,Marketplace,Debit Card,Completed,30892.5,False,False,False,False,False
+ORD-10035,2025-02-19,CUST-160,Headphones,Accessories,3.0,2304.29,6912.87,Chennai,Online,Credit Card,Completed,6912.87,False,False,False,False,False
+ORD-10036,2025-02-21,CUST-165,Mouse,Accessories,4.0,948.36,3793.44,Delhi,Online,Unknown,Cancelled,3793.44,False,False,False,False,False
+ORD-10037,2025-02-22,CUST-113,Webcam,Accessories,2.0,2903.94,5807.88,Hyderabad,Retail Store,Credit Card,Completed,5807.88,False,False,False,False,False
+ORD-10038,2025-02-24,CUST-172,Tablet,Mobiles,3.0,21195.41,63586.23,Mumbai,Marketplace,Cash,Completed,63586.229999999996,False,False,False,False,False
+ORD-10039,2025-02-25,CUST-189,Keyboard,Accessories,3.0,1712.15,5136.45,Jaipur,Online,Upi,Completed,5136.450000000001,False,False,False,False,False
+ORD-10040,2025-02-27,CUST-139,Laptop,Computers,2.0,68105.46,136210.92,Mumbai,Marketplace,Upi,Returned,136210.92,False,False,False,False,False
+ORD-10041,2025-02-28,CUST-111,Tablet,Mobiles,5.0,23731.17,118655.85,Hyderabad,Retail Store,Credit Card,Completed,118655.84999999999,False,False,False,False,False
+ORD-10042,2025-01-03,CUST-159,Tablet,Mobiles,2.0,21444.09,42888.18,Jaipur,Online,Cash,Returned,42888.18,False,False,False,False,False
+ORD-10043,2025-03-03,CUST-185,Monitor,Computers,2.0,15766.76,31533.52,Mumbai,Online,Upi,Completed,31533.52,False,False,False,False,False
+ORD-10044,2025-04-03,CUST-114,Tablet,Mobiles,5.0,20588.78,102943.9,Delhi,Retail Store,Cash,Cancelled,102943.9,False,False,False,False,False
+ORD-10045,2025-06-03,CUST-189,Laptop,Computers,3.0,59648.01,59648.01,Kolkata,Online,Net Banking,Completed,178944.03,True,False,False,False,False
+ORD-10046,2025-07-03,CUST-113,Keyboard,Accessories,3.0,1625.02,4875.06,Mumbai,Online,Credit Card,Completed,4875.0599999999995,False,False,False,False,False
+ORD-10047,2025-09-03,CUST-127,Laptop,Computers,4.0,57310.72,229242.88,Hyderabad,Marketplace,Cash,Returned,229242.88,False,False,False,False,False
+ORD-10048,2025-10-03,CUST-118,Keyboard,Accessories,3.0,1909.48,5728.44,Pune,Marketplace,Upi,Returned,5728.4400000000005,False,False,False,False,False
+ORD-10049,2025-12-03,CUST-151,Tablet,Mobiles,1.0,20344.52,20344.52,Jaipur,Online,Credit Card,Cancelled,20344.52,False,False,False,False,False
+ORD-10050,2025-03-13,CUST-144,Headphones,Accessories,1.0,2581.43,2581.43,Delhi,Marketplace,Debit Card,Completed,2581.43,False,False,False,False,False
+ORD-10051,2025-03-15,CUST-154,Webcam,Accessories,0.0,2895.91,14479.55,Hyderabad,Online,Cash,Cancelled,0.0,True,True,False,False,False
+ORD-10052,2025-03-16,CUST-113,Laptop,Computers,4.0,60997.02,243988.08,Pune,Marketplace,Upi,Completed,243988.08,False,False,False,False,False
+ORD-10053,,CUST-139,Smartphone,Mobiles,3.0,29704.42,148522.1,Bengaluru,Retail Store,Cash,Cancelled,89113.26,True,False,False,False,True
+ORD-10054,2025-03-19,CUST-110,Laptop,Computers,4.0,66084.91,264339.64,Delhi,Marketplace,Debit Card,Completed,264339.64,False,False,False,False,False
+ORD-10055,,CUST-184,Headphones,Accessories,3.0,2553.01,7659.03,Kolkata,Marketplace,Cash,Completed,7659.030000000001,False,False,False,False,True
+ORD-10056,2025-03-22,CUST-134,Monitor,Computers,1.0,14285.06,14285.06,Pune,Retail Store,Net Banking,Cancelled,14285.06,False,False,False,False,False
+ORD-10057,2025-03-23,CUST-124,Headphones,Accessories,3.0,2373.92,7121.76,Mumbai,Marketplace,Cash,Unknown,7121.76,False,False,False,False,False
+ORD-10058,2025-03-25,CUST-110,Tablet,Mobiles,5.0,20092.86,100464.3,Bengaluru,Retail Store,Credit Card,Completed,100464.3,False,False,False,False,False
+ORD-10059,2025-03-26,CUST-183,Smartphone,Mobiles,5.0,26937.87,134689.35,Unknown,Marketplace,Net Banking,Completed,134689.35,False,False,False,False,False
+ORD-10060,2025-03-28,Unknown,Smartphone,Mobiles,1.0,26060.24,26060.24,Bengaluru,Online,Debit Card,Completed,26060.24,False,False,False,False,False
+ORD-10061,2025-03-29,CUST-174,Mouse,Accessories,1.0,841.44,841.44,Pune,Retail Store,Debit Card,Completed,841.44,False,False,False,False,False
+ORD-10062,2025-03-31,CUST-136,Mouse,Accessories,5.0,867.24,4336.2,Jaipur,Retail Store,Cash,Cancelled,4336.2,False,False,False,False,False
+ORD-10063,2025-01-04,CUST-144,Tablet,Mobiles,5.0,19991.29,99956.45,Mumbai,Marketplace,Credit Card,Completed,99956.45000000001,False,False,False,False,False
+ORD-10064,2025-03-04,CUST-151,Smartphone,Mobiles,4.0,27531.07,110124.28,Delhi,Online,Upi,Completed,110124.28,False,False,False,False,False
+ORD-10065,2025-04-04,CUST-109,Webcam,Accessories,3.0,2945.07,8835.21,Kolkata,Online,Upi,Completed,8835.210000000001,False,False,False,False,False
+ORD-10066,2025-06-04,CUST-109,Webcam,Accessories,4.0,3419.89,13679.56,Kolkata,Marketplace,Credit Card,Cancelled,13679.56,False,False,False,False,False
+ORD-10067,2025-07-04,CUST-156,Headphones,Accessories,5.0,2639.74,13198.7,Chennai,Online,Cash,Returned,13198.699999999999,False,False,False,False,False
+ORD-10068,2025-08-04,CUST-148,Smartphone,Mobiles,5.0,28079.65,140398.25,Jaipur,Marketplace,Net Banking,Completed,140398.25,False,False,False,False,False
+ORD-10069,2025-10-04,CUST-123,Tablet,Mobiles,2.0,22614.08,45228.16,Delhi,Online,Upi,Completed,45228.16,False,False,False,False,False
+ORD-10070,2025-11-04,CUST-138,Monitor,Computers,1.0,13724.45,13724.45,Delhi,Retail Store,Debit Card,Completed,13724.45,False,False,False,False,False
+ORD-10071,2025-04-13,CUST-117,Mouse,Accessories,2.0,878.3,1756.6,Chennai,Online,Credit Card,Returned,1756.6,False,False,False,False,False
+ORD-10072,2025-04-14,CUST-182,Webcam,Accessories,4.0,3187.78,12751.12,Kolkata,Online,Debit Card,Completed,12751.12,False,False,False,False,False
+ORD-10073,2025-04-16,Unknown,Webcam,Accessories,5.0,3297.66,16488.3,Kolkata,Retail Store,Debit Card,Returned,16488.3,False,False,False,False,False
+ORD-10074,2025-04-17,CUST-126,Mouse,Accessories,3.0,942.28,942.28,Pune,Online,Debit Card,Returned,2826.84,True,False,False,False,False
+ORD-10075,2025-04-19,CUST-185,Keyboard,Accessories,5.0,1667.56,8337.8,Hyderabad,Retail Store,Upi,Returned,8337.8,False,False,False,False,False
+ORD-10076,2025-04-20,CUST-108,Mouse,Accessories,3.0,978.47,2935.41,Chennai,Online,Net Banking,Cancelled,2935.41,False,False,False,False,False
+ORD-10077,2025-04-22,CUST-140,Smartphone,Mobiles,5.0,28524.62,142623.1,Kolkata,Marketplace,Cash,Cancelled,142623.1,False,False,False,False,False
+ORD-10078,2025-04-23,CUST-123,Webcam,Accessories,1.0,3257.65,3257.65,Pune,Online,Debit Card,Returned,3257.65,False,False,False,False,False
+ORD-10079,2025-04-25,CUST-101,Smartphone,Mobiles,1.0,28363.72,28363.72,Hyderabad,Retail Store,Debit Card,Returned,28363.72,False,False,False,False,False
+ORD-10080,2025-04-26,CUST-168,Keyboard,Accessories,4.0,1907.73,7630.92,Unknown,Retail Store,Credit Card,Completed,7630.92,False,False,False,False,False
+ORD-10081,2025-04-27,CUST-170,Smartphone,Mobiles,5.0,13704.22,129352.55,Pune,Marketplace,Upi,Completed,68521.09999999999,True,False,False,False,False
+ORD-10082,2025-04-29,CUST-138,Mouse,Accessories,0.0,949.38,3797.52,Mumbai,Marketplace,Unknown,Completed,0.0,True,True,False,False,False
+ORD-10083,2025-04-30,CUST-157,Mouse,Accessories,5.0,947.26,4736.3,Delhi,Marketplace,Credit Card,Completed,4736.3,False,False,False,False,False
+ORD-10084,2025-02-05,CUST-115,Headphones,Accessories,2.0,2323.89,4647.78,Pune,Marketplace,Debit Card,Completed,4647.78,False,False,False,False,False
+ORD-10085,2025-03-05,CUST-116,Mouse,Accessories,2.0,941.34,1882.68,Pune,Marketplace,Net Banking,Completed,1882.68,False,False,False,False,False
+ORD-10086,2025-05-05,CUST-143,Tablet,Mobiles,4.0,21455.98,85823.92,Chennai,Marketplace,Upi,Returned,85823.92,False,False,False,False,False
+ORD-10087,2025-06-05,CUST-125,Tablet,Mobiles,5.0,20321.31,101606.55,Kolkata,Marketplace,Cash,Completed,101606.55,False,False,False,False,False
+ORD-10088,2025-08-05,CUST-153,Laptop,Computers,3.0,13704.22,192922.77,Hyderabad,Online,Upi,Completed,41112.659999999996,True,False,False,False,False
+ORD-10089,2025-09-05,CUST-187,Mouse,Accessories,5.0,863.16,4315.8,Bengaluru,Online,Debit Card,Completed,4315.8,False,False,False,False,False
+ORD-10090,2025-11-05,CUST-182,Headphones,Accessories,3.0,2640.65,7921.95,Hyderabad,Online,Credit Card,Cancelled,7921.950000000001,False,False,False,False,False
+ORD-10091,2025-12-05,CUST-170,Laptop,Computers,5.0,59320.46,296602.3,Kolkata,Online,Upi,Returned,296602.3,False,False,False,False,False
+ORD-10092,2025-05-14,CUST-160,Webcam,Accessories,1.0,3296.08,3296.08,Hyderabad,Online,Cash,Cancelled,3296.08,False,False,False,False,False
+ORD-10093,2025-05-15,CUST-141,Tablet,Mobiles,1.0,20859.64,20859.64,Mumbai,Marketplace,Cash,Cancelled,20859.64,False,False,False,False,False
+ORD-10094,2025-05-16,CUST-182,Smartphone,Mobiles,1.0,28875.11,28875.11,Jaipur,Online,Upi,Completed,28875.11,False,False,False,False,False
+ORD-10095,2025-05-18,CUST-188,Smartphone,Mobiles,1.0,28593.18,28593.18,Kolkata,Marketplace,Credit Card,Completed,28593.18,False,False,False,False,False
+ORD-10096,2025-05-19,CUST-106,Tablet,Mobiles,2.0,23324.24,46648.48,Jaipur,Marketplace,Upi,Returned,46648.48,False,False,False,False,False
+ORD-10097,2025-05-21,CUST-140,Tablet,Mobiles,4.0,23487.11,93948.44,Pune,Retail Store,Credit Card,Completed,93948.44,False,False,False,False,False
+ORD-10098,2025-05-22,CUST-145,Laptop,Computers,4.0,65040.33,260161.32,Unknown,Retail Store,Upi,Cancelled,260161.32,False,False,False,False,False
+ORD-10099,2025-05-24,CUST-105,Monitor,Computers,1.0,15180.4,15180.4,Mumbai,Online,Credit Card,Completed,15180.4,False,False,False,False,False
+ORD-10100,2025-05-25,CUST-188,Mouse,Accessories,3.0,920.08,2760.24,Hyderabad,Online,Upi,Returned,2760.2400000000002,False,False,False,False,False
+ORD-10101,2025-05-27,CUST-141,Laptop,Computers,1.0,66763.41,66763.41,Chennai,Retail Store,Upi,Completed,66763.41,False,False,False,False,False
+ORD-10102,,CUST-117,Laptop,Computers,4.0,67952.34,271809.36,Hyderabad,Retail Store,Debit Card,Returned,271809.36,False,False,False,False,True
+ORD-10103,2025-05-30,CUST-140,Headphones,Accessories,4.0,2536.21,10144.84,Unknown,Online,Net Banking,Completed,10144.84,False,False,False,False,False
+ORD-10104,2025-05-31,CUST-152,Headphones,Accessories,3.0,2599.89,7799.67,Delhi,Retail Store,Debit Card,Cancelled,7799.67,False,False,False,False,False
+ORD-10105,2025-02-06,CUST-162,Smartphone,Mobiles,1.0,28046.78,28046.78,Bengaluru,Marketplace,Debit Card,Completed,28046.78,False,False,False,False,False
+ORD-10106,2025-03-06,CUST-112,Laptop,Computers,3.0,59248.14,296240.7,Pune,Online,Cash,Completed,177744.41999999998,True,False,False,False,False
+ORD-10107,2025-04-06,CUST-187,Tablet,Mobiles,4.0,22592.37,90369.48,Pune,Online,Debit Card,Cancelled,90369.48,False,False,False,False,False
+ORD-10108,2025-06-06,CUST-153,Smartphone,Mobiles,5.0,26975.43,134877.15,Jaipur,Online,Credit Card,Completed,134877.15,False,False,False,False,False
+ORD-10109,2025-07-06,CUST-109,Monitor,Computers,3.0,13704.22,41112.66,Hyderabad,Retail Store,Debit Card,Completed,41112.659999999996,False,False,False,False,False
+ORD-10110,2025-09-06,CUST-158,Mouse,Accessories,3.0,927.44,2782.32,Hyderabad,Online,Credit Card,Returned,2782.32,False,False,False,False,False
+ORD-10111,2025-10-06,CUST-148,Headphones,Accessories,3.0,2465.71,7397.13,Chennai,Retail Store,Credit Card,Cancelled,7397.13,False,False,False,False,False
+ORD-10112,2025-12-06,CUST-166,Keyboard,Accessories,5.0,1939.11,9695.55,Mumbai,Marketplace,Net Banking,Completed,9695.55,False,False,False,False,False
+ORD-10113,2025-06-13,CUST-122,Mouse,Accessories,3.0,953.98,2861.94,Delhi,Retail Store,Net Banking,Completed,2861.94,False,False,False,False,False
+ORD-10114,2025-06-15,CUST-111,Monitor,Computers,3.0,13258.97,13258.97,Kolkata,Marketplace,Net Banking,Completed,39776.909999999996,True,False,False,False,False
+ORD-10115,2025-06-16,CUST-144,Laptop,Computers,2.0,59943.21,119886.42,Mumbai,Marketplace,Credit Card,Completed,119886.42,False,False,False,False,False
+ORD-10116,2025-06-18,CUST-102,Mouse,Accessories,5.0,958.89,4794.45,Chennai,Marketplace,Debit Card,Completed,4794.45,False,False,False,False,False
+ORD-10117,2025-06-19,CUST-160,Mouse,Accessories,1.0,-999.0,918.15,Pune,Retail Store,Credit Card,Completed,-999.0,True,False,True,False,False
+ORD-10118,2025-06-21,CUST-189,Webcam,Accessories,1.0,3374.15,3374.15,Bengaluru,Online,Cash,Returned,3374.15,False,False,False,False,False
+ORD-10119,2025-06-22,CUST-183,Smartphone,Mobiles,4.0,27371.91,109487.64,Chennai,Retail Store,Upi,Returned,109487.64,False,False,False,False,False
+ORD-10120,2025-06-23,CUST-147,Smartphone,Mobiles,4.0,26117.01,104468.04,Chennai,Online,Debit Card,Cancelled,104468.04,False,False,False,False,False
+ORD-10121,2025-06-25,CUST-118,Webcam,Accessories,5.0,3235.82,16179.1,Kolkata,Marketplace,Net Banking,Returned,16179.1,False,False,False,False,False
+ORD-10122,2025-06-26,CUST-140,Smartphone,Mobiles,3.0,27398.41,82195.23,Delhi,Online,Net Banking,Returned,82195.23,False,False,False,False,False
+ORD-10123,2025-06-28,CUST-182,Laptop,Computers,3.0,61619.65,184858.95,Mumbai,Online,Upi,Completed,184858.95,False,False,False,False,False
+ORD-10124,2025-06-29,Unknown,Webcam,Accessories,5.0,3029.03,15145.15,Mumbai,Online,Upi,Completed,15145.150000000001,False,False,False,False,False
+ORD-10125,2025-01-07,CUST-102,Webcam,Accessories,3.0,3195.71,9587.13,Pune,Online,Credit Card,Cancelled,9587.130000000001,False,False,False,False,False
+ORD-10126,2025-02-07,CUST-157,Tablet,Mobiles,5.0,22656.26,113281.3,Bengaluru,Marketplace,Cash,Returned,113281.29999999999,False,False,False,False,False
+ORD-10127,2025-04-07,CUST-167,Keyboard,Accessories,1.0,1751.98,1751.98,Hyderabad,Marketplace,Credit Card,Unknown,1751.98,False,False,False,False,False
+ORD-10128,2025-05-07,CUST-143,Tablet,Mobiles,2.0,23181.96,46363.92,Chennai,Marketplace,Credit Card,Completed,46363.92,False,False,False,False,False
+ORD-10129,2025-07-07,CUST-111,Monitor,Computers,5.0,14752.66,73763.3,Kolkata,Retail Store,Credit Card,Completed,73763.3,False,False,False,False,False
+ORD-10130,2025-08-07,CUST-148,Monitor,Computers,5.0,13354.44,66772.2,Pune,Retail Store,Net Banking,Cancelled,66772.2,False,False,False,False,False
+ORD-10131,2025-10-07,CUST-101,Mouse,Accessories,4.0,841.95,3367.8,Delhi,Online,Upi,Completed,3367.8,False,False,False,False,False
+ORD-10132,2025-11-07,CUST-183,Laptop,Computers,4.0,61357.77,245431.08,Bengaluru,Online,Upi,Completed,245431.08,False,False,False,False,False
+ORD-10133,2025-12-07,CUST-116,Keyboard,Accessories,1.0,1720.09,1720.09,Chennai,Retail Store,Cash,Returned,1720.09,False,False,False,False,False
+ORD-10134,2025-07-14,CUST-156,Webcam,Accessories,5.0,3185.6,15928.0,Jaipur,Marketplace,Cash,Cancelled,15928.0,False,False,False,False,False
+ORD-10135,2025-07-15,Unknown,Keyboard,Accessories,4.0,1966.76,7867.04,Kolkata,Retail Store,Net Banking,Completed,7867.04,False,False,False,False,False
+ORD-10136,2025-07-17,CUST-166,Laptop,Computers,3.0,61257.1,183771.3,Chennai,Retail Store,Net Banking,Returned,183771.3,False,False,False,False,False
+ORD-10137,2025-07-18,CUST-114,Monitor,Computers,5.0,15905.28,79526.4,Delhi,Marketplace,Cash,Completed,79526.40000000001,False,False,False,False,False
+ORD-10138,2025-07-20,CUST-131,Mouse,Accessories,4.0,832.3,3329.2,Delhi,Online,Debit Card,Returned,3329.2,False,False,False,False,False
+ORD-10139,2025-07-21,CUST-177,Webcam,Accessories,3.0,3510.75,10532.25,Bengaluru,Online,Net Banking,Completed,10532.25,False,False,False,False,False
+ORD-10140,2025-07-23,CUST-171,Monitor,Computers,1.0,13295.98,13295.98,Mumbai,Retail Store,Debit Card,Cancelled,13295.98,False,False,False,False,False
+ORD-10141,2025-07-24,CUST-122,Headphones,Accessories,5.0,2661.29,13306.45,Pune,Online,Unknown,Cancelled,13306.45,False,False,False,False,False
+ORD-10142,2025-07-26,CUST-110,Laptop,Computers,2.0,64173.79,128347.58,Kolkata,Marketplace,Cash,Returned,128347.58,False,False,False,False,False
+ORD-10143,2025-07-27,CUST-136,Laptop,Computers,5.0,64968.95,324844.75,Kolkata,Retail Store,Upi,Cancelled,324844.75,False,False,False,False,False
+ORD-10144,2025-07-29,CUST-156,Smartphone,Mobiles,1.0,30005.5,30005.5,Bengaluru,Online,Net Banking,Completed,30005.5,False,False,False,False,False
+ORD-10145,2025-07-30,CUST-168,Headphones,Accessories,4.0,2264.8,9059.2,Bengaluru,Marketplace,Net Banking,Returned,9059.2,False,False,False,False,False
+ORD-10146,2025-07-31,CUST-122,Mouse,Accessories,2.0,963.5,1927.0,Hyderabad,Retail Store,Cash,Cancelled,1927.0,False,False,False,False,False
+ORD-10147,2025-02-08,CUST-140,Webcam,Accessories,2.0,3257.8,6515.6,Bengaluru,Online,Credit Card,Completed,6515.6,False,False,False,False,False
+ORD-10148,2025-03-08,CUST-117,Webcam,Accessories,5.0,2934.28,14671.4,Chennai,Retail Store,Debit Card,Returned,14671.400000000001,False,False,False,False,False
+ORD-10149,2025-05-08,CUST-157,Monitor,Computers,5.0,15946.36,79731.8,Delhi,Marketplace,Debit Card,Completed,79731.8,False,False,False,False,False
+ORD-10150,2025-06-08,CUST-152,Smartphone,Mobiles,1.0,30786.45,30786.45,Kolkata,Marketplace,Cash,Completed,30786.45,False,False,False,False,False
+ORD-10151,2025-08-08,CUST-120,Laptop,Computers,2.0,67149.7,134299.4,Bengaluru,Retail Store,Upi,Completed,134299.4,False,False,False,False,False
+ORD-10152,2025-09-08,CUST-106,Headphones,Accessories,1.0,2350.99,2350.99,Hyderabad,Online,Credit Card,Completed,2350.99,False,False,False,False,False
+ORD-10153,2025-11-08,CUST-141,Webcam,Accessories,4.0,3099.71,12398.84,Bengaluru,Marketplace,Net Banking,Cancelled,12398.84,False,False,False,False,False
+ORD-10154,2025-12-08,CUST-149,Tablet,Mobiles,3.0,21051.98,63155.94,Delhi,Marketplace,Credit Card,Completed,63155.94,False,False,False,False,False
+ORD-10155,2025-08-14,CUST-128,Keyboard,Accessories,2.0,1947.26,3894.52,Hyderabad,Marketplace,Cash,Completed,3894.52,False,False,False,False,False
+ORD-10156,,CUST-159,Keyboard,Accessories,4.0,1727.78,6911.12,Kolkata,Online,Credit Card,Completed,6911.12,False,False,False,False,True
+ORD-10157,2025-08-17,CUST-101,Smartphone,Mobiles,1.0,30096.16,30096.16,Delhi,Online,Debit Card,Completed,30096.16,False,False,False,False,False
+ORD-10158,2025-08-18,CUST-170,Tablet,Mobiles,3.0,21728.9,65186.7,Kolkata,Retail Store,Net Banking,Cancelled,65186.700000000004,False,False,False,False,False
+ORD-10159,2025-08-19,CUST-160,Keyboard,Accessories,4.0,1913.27,7653.08,Jaipur,Online,Cash,Completed,7653.08,False,False,False,False,False
+ORD-10160,2025-08-21,CUST-151,Smartphone,Mobiles,1.0,25770.61,25770.61,Bengaluru,Retail Store,Credit Card,Cancelled,25770.61,False,False,False,False,False
+ORD-10161,2025-08-22,CUST-113,Tablet,Mobiles,3.0,21705.08,65115.24,Pune,Marketplace,Net Banking,Returned,65115.240000000005,False,False,False,False,False
+ORD-10162,2025-08-24,CUST-104,Laptop,Computers,2.0,58851.23,117702.46,Hyderabad,Online,Net Banking,Completed,117702.46,False,False,False,False,False
+ORD-10163,2025-08-25,CUST-105,Headphones,Accessories,3.0,2406.28,7218.84,Pune,Marketplace,Upi,Returned,7218.84,False,False,False,False,False
+ORD-10164,2025-08-27,Unknown,Monitor,Computers,4.0,15074.75,60299.0,Pune,Online,Net Banking,Completed,60299.0,False,False,False,False,False
+ORD-10165,2025-08-28,CUST-114,Monitor,Computers,2.0,14258.17,28516.34,Pune,Online,Upi,Completed,28516.34,False,False,False,False,False
+ORD-10166,2025-08-30,CUST-101,Tablet,Mobiles,1.0,22035.94,22035.94,Delhi,Retail Store,Upi,Completed,22035.94,False,False,False,False,False
+ORD-10167,2025-08-31,CUST-142,Monitor,Computers,3.0,15313.69,45941.07,Kolkata,Retail Store,Credit Card,Completed,45941.07,False,False,False,False,False
+ORD-10168,2025-02-09,CUST-122,Headphones,Accessories,3.0,2489.93,7469.79,Kolkata,Marketplace,Credit Card,Completed,7469.789999999999,False,False,False,False,False
+ORD-10169,2025-03-09,CUST-143,Mouse,Accessories,2.0,977.47,1954.94,Pune,Retail Store,Debit Card,Cancelled,1954.94,False,False,False,False,False
+ORD-10170,2025-05-09,CUST-114,Unknown,Accessories,1.0,818.53,818.53,Delhi,Online,Upi,Cancelled,818.53,False,False,False,False,False
+ORD-10171,2025-06-09,Unknown,Laptop,Computers,1.0,13704.22,58135.19,Pune,Online,Upi,Returned,13704.22,True,False,False,False,False
+ORD-10172,2025-07-09,CUST-122,Keyboard,Accessories,3.0,1824.92,5474.76,Mumbai,Retail Store,Cash,Cancelled,5474.76,False,False,False,False,False
+ORD-10173,2025-09-09,CUST-148,Monitor,Computers,1.0,15524.77,15524.77,Hyderabad,Retail Store,Upi,Cancelled,15524.77,False,False,False,False,False
+ORD-10174,2025-10-09,CUST-177,Tablet,Mobiles,5.0,20918.76,104593.8,Mumbai,Marketplace,Debit Card,Completed,104593.79999999999,False,False,False,False,False
+ORD-10175,2025-12-09,CUST-108,Webcam,Accessories,4.0,3510.18,14040.72,Delhi,Marketplace,Net Banking,Completed,14040.72,False,False,False,False,False
+ORD-10176,2025-09-13,CUST-172,Headphones,Accessories,3.0,2550.37,7651.11,Delhi,Online,Debit Card,Completed,7651.11,False,False,False,False,False
+ORD-10177,2025-09-15,CUST-177,Mouse,Accessories,2.0,824.06,1648.12,Pune,Marketplace,Credit Card,Completed,1648.12,False,False,False,False,False
+ORD-10178,2025-09-16,CUST-115,Laptop,Computers,4.0,-999.0,259169.08,Kolkata,Marketplace,Credit Card,Returned,-3996.0,True,False,True,False,False
+ORD-10179,2025-09-18,CUST-114,Tablet,Mobiles,2.0,23716.09,47432.18,Unknown,Online,Upi,Returned,47432.18,False,False,False,False,False
+ORD-10180,2025-09-19,CUST-162,Smartphone,Mobiles,4.0,26168.49,104673.96,Kolkata,Retail Store,Upi,Cancelled,104673.96,False,False,False,False,False
+ORD-10181,2025-09-21,CUST-150,Headphones,Accessories,1.0,2258.29,2258.29,Jaipur,Retail Store,Debit Card,Completed,2258.29,False,False,False,False,False
+ORD-10182,2025-09-22,CUST-180,Unknown,Mobiles,3.0,30130.13,90390.39,Bengaluru,Retail Store,Upi,Returned,90390.39,False,False,False,False,False
+ORD-10183,2025-09-24,CUST-140,Smartphone,Mobiles,2.0,25482.91,50965.82,Hyderabad,Online,Credit Card,Completed,50965.82,False,False,False,False,False
+ORD-10184,2025-09-25,CUST-175,Mouse,Accessories,5.0,813.27,4066.35,Pune,Retail Store,Upi,Completed,4066.35,False,False,False,False,False
+ORD-10185,2025-09-26,CUST-156,Tablet,Mobiles,5.0,20916.12,104580.6,Hyderabad,Online,Debit Card,Completed,104580.59999999999,False,False,False,False,False
+ORD-10186,2025-09-28,CUST-161,Monitor,Computers,4.0,15154.73,60618.92,Kolkata,Retail Store,Credit Card,Returned,60618.92,False,False,False,False,False
+ORD-10187,2025-09-29,CUST-183,Mouse,Accessories,5.0,-999.0,4427.35,Unknown,Marketplace,Upi,Completed,-4995.0,True,False,True,False,False
+ORD-10188,2025-01-10,CUST-147,Tablet,Mobiles,0.0,21595.03,43190.06,Jaipur,Online,Cash,Cancelled,0.0,True,True,False,False,False
+ORD-10189,2025-02-10,CUST-142,Mouse,Accessories,2.0,932.86,1865.72,Mumbai,Retail Store,Net Banking,Completed,1865.72,False,False,False,False,False
+ORD-10190,2025-04-10,CUST-118,Smartphone,Mobiles,4.0,30010.3,120041.2,Jaipur,Marketplace,Credit Card,Completed,120041.2,False,False,False,False,False
+ORD-10191,2025-05-10,CUST-158,Headphones,Accessories,3.0,2616.75,7850.25,Pune,Retail Store,Credit Card,Completed,7850.25,False,False,False,False,False
+ORD-10192,2025-07-10,CUST-167,Keyboard,Accessories,1.0,1883.21,1883.21,Hyderabad,Marketplace,Net Banking,Completed,1883.21,False,False,False,False,False
+ORD-10193,2025-08-10,CUST-163,Monitor,Computers,1.0,15671.52,15671.52,Kolkata,Marketplace,Cash,Completed,15671.52,False,False,False,False,False
+ORD-10194,2025-10-10,CUST-119,Laptop,Computers,1.0,65020.64,65020.64,Bengaluru,Online,Credit Card,Cancelled,65020.64,False,False,False,False,False
+ORD-10195,2025-11-10,CUST-183,Webcam,Accessories,2.0,3340.36,6680.72,Jaipur,Retail Store,Credit Card,Returned,6680.72,False,False,False,False,False
+ORD-10196,2025-10-13,CUST-155,Headphones,Accessories,2.0,2540.49,5080.98,Bengaluru,Retail Store,Upi,Returned,5080.98,False,False,False,False,False
+ORD-10197,2025-10-14,CUST-107,Keyboard,Accessories,5.0,13704.22,8941.75,Mumbai,Retail Store,Credit Card,Completed,68521.09999999999,True,False,False,False,False
+ORD-10198,2025-10-15,CUST-112,Monitor,Computers,4.0,13522.33,54089.32,Delhi,Marketplace,Upi,Completed,54089.32,False,False,False,False,False
+ORD-10199,2025-10-17,Unknown,Laptop,Computers,5.0,58820.6,294103.0,Pune,Retail Store,Cash,Completed,294103.0,False,False,False,False,False
+ORD-10200,2025-10-18,CUST-125,Webcam,Accessories,2.0,3009.34,6018.68,Jaipur,Online,Debit Card,Completed,6018.68,False,False,False,False,False
+ORD-10201,2025-10-20,CUST-112,Laptop,Computers,3.0,59017.05,177051.15,Pune,Online,Debit Card,Completed,177051.15000000002,False,False,False,False,False
+ORD-10202,2025-10-21,CUST-159,Webcam,Accessories,2.0,3197.12,6394.24,Jaipur,Online,Credit Card,Completed,6394.24,False,False,False,False,False
+ORD-10203,2025-10-23,CUST-127,Smartphone,Mobiles,2.0,29482.9,58965.8,Jaipur,Marketplace,Net Banking,Completed,58965.8,False,False,False,False,False
+ORD-10204,2025-10-24,CUST-188,Webcam,Accessories,4.0,3489.92,13959.68,Hyderabad,Online,Debit Card,Completed,13959.68,False,False,False,False,False
+ORD-10205,2025-10-26,CUST-138,Webcam,Accessories,2.0,3233.85,6467.7,Pune,Online,Net Banking,Returned,6467.7,False,False,False,False,False
+ORD-10206,2025-10-27,CUST-149,Keyboard,Accessories,3.0,1679.51,5038.53,Pune,Online,Debit Card,Completed,5038.53,False,False,False,False,False
+ORD-10207,2025-10-29,CUST-147,Laptop,Computers,5.0,63044.43,315222.15,Chennai,Marketplace,Credit Card,Cancelled,315222.15,False,False,False,False,False
+ORD-10208,2025-10-30,CUST-137,Headphones,Accessories,5.0,2630.01,13150.05,Pune,Marketplace,Upi,Completed,13150.050000000001,False,False,False,False,False
+ORD-10209,2025-01-11,CUST-121,Keyboard,Accessories,5.0,1663.44,8317.2,Pune,Marketplace,Upi,Completed,8317.2,False,False,False,False,False
+ORD-10210,2025-02-11,CUST-176,Headphones,Accessories,1.0,2339.75,2339.75,Chennai,Retail Store,Upi,Completed,2339.75,False,False,False,False,False
+ORD-10211,2025-03-11,CUST-112,Smartphone,Mobiles,2.0,29177.37,58354.74,Kolkata,Retail Store,Net Banking,Returned,58354.74,False,False,False,False,False
+ORD-10212,2025-05-11,CUST-148,Headphones,Accessories,3.0,2374.2,7122.6,Delhi,Online,Credit Card,Completed,7122.599999999999,False,False,False,False,False
+ORD-10213,2025-06-11,CUST-101,Laptop,Computers,5.0,66811.06,334055.3,Kolkata,Online,Debit Card,Completed,334055.3,False,False,False,False,False
+ORD-10214,2025-08-11,CUST-148,Monitor,Computers,3.0,14606.05,43818.15,Kolkata,Retail Store,Credit Card,Completed,43818.149999999994,False,False,False,False,False
+ORD-10215,2025-09-11,CUST-108,Headphones,Accessories,1.0,2726.12,2726.12,Bengaluru,Marketplace,Net Banking,Completed,2726.12,False,False,False,False,False
+ORD-10216,2025-11-11,CUST-150,Smartphone,Mobiles,2.0,26363.22,52726.44,Mumbai,Online,Net Banking,Completed,52726.44,False,False,False,False,False
+ORD-10217,2025-12-11,CUST-101,Monitor,Computers,1.0,15708.86,15708.86,Delhi,Marketplace,Cash,Completed,15708.86,False,False,False,False,False
+ORD-10218,2025-11-14,CUST-136,Monitor,Computers,5.0,14592.47,72962.35,Chennai,Online,Unknown,Cancelled,72962.34999999999,False,False,False,False,False
+ORD-10219,2025-11-15,CUST-134,Smartphone,Mobiles,5.0,29353.04,146765.2,Bengaluru,Marketplace,Upi,Cancelled,146765.2,False,False,False,False,False
+ORD-10220,2025-11-17,CUST-131,Webcam,Accessories,4.0,2912.07,11648.28,Jaipur,Retail Store,Upi,Returned,11648.28,False,False,False,False,False
+ORD-10221,2025-11-18,CUST-157,Mouse,Accessories,4.0,945.15,3780.6,Kolkata,Marketplace,Credit Card,Completed,3780.6,False,False,False,False,False
+ORD-10222,2025-11-20,CUST-139,Webcam,Accessories,3.0,3288.97,9866.91,Kolkata,Online,Debit Card,Cancelled,9866.91,False,False,False,False,False
+ORD-10223,2025-11-21,CUST-136,Headphones,Accessories,2.0,2281.03,4562.06,Bengaluru,Marketplace,Upi,Completed,4562.06,False,False,False,False,False
+ORD-10224,2025-11-22,CUST-157,Smartphone,Mobiles,4.0,27400.39,109601.56,Mumbai,Marketplace,Cash,Completed,109601.56,False,False,False,False,False
+ORD-10225,2025-11-24,CUST-127,Monitor,Computers,4.0,14387.19,57548.76,Chennai,Retail Store,Debit Card,Completed,57548.76,False,False,False,False,False
+ORD-10226,2025-11-25,CUST-185,Monitor,Computers,4.0,14043.87,56175.48,Hyderabad,Online,Upi,Returned,56175.48,False,False,False,False,False
+ORD-10227,2025-11-27,CUST-188,Webcam,Accessories,5.0,2905.76,14528.8,Bengaluru,Online,Net Banking,Returned,14528.800000000001,False,False,False,False,False
+ORD-10228,2025-11-28,CUST-189,Mouse,Accessories,2.0,905.65,1811.3,Kolkata,Retail Store,Unknown,Completed,1811.3,False,False,False,False,False
+ORD-10229,2025-11-30,CUST-166,Headphones,Accessories,5.0,2433.17,12165.85,Unknown,Retail Store,Debit Card,Cancelled,12165.85,False,False,False,False,False
+ORD-10230,2025-01-12,CUST-165,Keyboard,Accessories,1.0,1803.22,1803.22,Chennai,Marketplace,Credit Card,Completed,1803.22,False,False,False,False,False
+ORD-10231,2025-03-12,CUST-162,Smartphone,Mobiles,4.0,27117.23,108468.92,Bengaluru,Retail Store,Debit Card,Completed,108468.92,False,False,False,False,False
+ORD-10232,2025-04-12,CUST-109,Smartphone,Mobiles,5.0,28937.94,144689.7,Mumbai,Retail Store,Cash,Returned,144689.69999999998,False,False,False,False,False
+ORD-10233,2025-06-12,CUST-172,Headphones,Accessories,1.0,2413.27,2413.27,Mumbai,Online,Cash,Cancelled,2413.27,False,False,False,False,False
+ORD-10234,2025-07-12,CUST-122,Tablet,Mobiles,4.0,22738.54,90954.16,Mumbai,Online,Net Banking,Completed,90954.16,False,False,False,False,False
+ORD-10235,2025-09-12,CUST-126,Tablet,Mobiles,1.0,21047.49,21047.49,Chennai,Marketplace,Net Banking,Returned,21047.49,False,False,False,False,False
+ORD-10236,2025-10-12,CUST-149,Smartphone,Mobiles,5.0,29127.79,145638.95,Kolkata,Marketplace,Debit Card,Returned,145638.95,False,False,False,False,False
+ORD-10237,2025-11-12,CUST-106,Mouse,Accessories,2.0,922.59,1845.18,Delhi,Marketplace,Net Banking,Completed,1845.18,False,False,False,False,False
+ORD-10238,2025-12-13,CUST-162,Monitor,Computers,3.0,13117.36,39352.08,Hyderabad,Retail Store,Cash,Cancelled,39352.08,False,False,False,False,False
+ORD-10239,2025-12-14,CUST-116,Webcam,Accessories,4.0,3164.12,12656.48,Jaipur,Marketplace,Net Banking,Completed,12656.48,False,False,False,False,False
+ORD-10240,2025-12-16,CUST-149,Headphones,Accessories,5.0,2494.91,12474.55,Bengaluru,Retail Store,Net Banking,Completed,12474.55,False,False,False,False,False
+ORD-10241,2025-12-17,CUST-185,Tablet,Mobiles,2.0,23815.76,47631.52,Jaipur,Online,Net Banking,Cancelled,47631.52,False,False,False,False,False
+ORD-10242,2025-12-19,CUST-167,Webcam,Accessories,1.0,3369.39,3369.39,Mumbai,Marketplace,Upi,Completed,3369.39,False,False,False,False,False
+ORD-10243,2025-12-20,CUST-154,Mouse,Accessories,3.0,853.24,2559.72,Chennai,Retail Store,Credit Card,Completed,2559.7200000000003,False,False,False,False,False
+ORD-10244,2025-12-22,CUST-153,Headphones,Accessories,3.0,2454.99,7364.97,Delhi,Online,Cash,Cancelled,7364.969999999999,False,False,False,False,False
+ORD-10245,2025-12-23,CUST-133,Headphones,Accessories,5.0,2333.85,11669.25,Pune,Online,Credit Card,Completed,11669.25,False,False,False,False,False
+ORD-10246,2025-12-25,Unknown,Tablet,Mobiles,1.0,20408.65,20408.65,Chennai,Marketplace,Cash,Completed,20408.65,False,False,False,False,False
+ORD-10247,2025-12-26,CUST-126,Laptop,Computers,2.0,68182.76,136365.52,Mumbai,Marketplace,Upi,Completed,136365.52,False,False,False,False,False
+ORD-10248,2025-12-28,CUST-156,Monitor,Computers,3.0,15755.41,47266.23,Delhi,Marketplace,Cash,Completed,47266.229999999996,False,False,False,False,False
+ORD-10249,2025-12-29,CUST-123,Webcam,Accessories,1.0,3386.07,3386.07,Delhi,Retail Store,Net Banking,Completed,3386.07,False,False,False,False,False
+ORD-10250,2025-12-31,CUST-110,Mouse,Accessories,3.0,959.86,2879.58,Hyderabad,Online,Upi,Completed,2879.58,False,False,False,False,False
+ORD-10102,2025-05-28,CUST-117,Laptop,Computers,4.0,67952.34,271809.36,Hyderabad,Retail Store,Debit Card,Returned,271809.36,False,False,False,False,False
